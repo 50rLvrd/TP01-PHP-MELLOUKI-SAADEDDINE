@@ -9,6 +9,7 @@
 
     <?php
         echo "Ce texte est généré par PHP.";
+        //PHP est exécuté sur le serveur (Apache) avant que la page ne soit envoyée au navigateur. Le serveur remplace le code PHP par le texte/HTML qu'il produit, et le navigateur ne reçoit et n'affiche que ce résultat final
     ?>
 </body>
 </html>
